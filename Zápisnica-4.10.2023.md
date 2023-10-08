@@ -1,3 +1,5 @@
+Prítomní: Monika, Oliver,
+
 > Na stretnutí s cvičiacim
 > * Vytvorili sme repozitár projektu. 
 > * Cvičný repozitár máme na pláne do konca tohto týždňa (DÚ 1).
