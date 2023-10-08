@@ -1,4 +1,4 @@
-> Prítomní: Monika, Oliver
+> **Prítomní**: Monika, Oliver
 
 > Na stretnutí s cvičiacim
 > * Vytvorili sme repozitár projektu. 
