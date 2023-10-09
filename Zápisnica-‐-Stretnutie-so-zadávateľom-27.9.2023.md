@@ -1,0 +1,1 @@
+Na stretnuti sme si presli
