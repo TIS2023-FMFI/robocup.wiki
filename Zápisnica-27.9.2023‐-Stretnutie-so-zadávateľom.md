@@ -15,8 +15,8 @@ Na stretnutí sme si prešli organizáciu Robocupu ako takého. Začali sme sa r
  - Konfigurácia hodnotenia kategórií
 
 ## Používatelia
- - Admin - môže všetko :) 
- - Organizator - robí check-in, editovať registráciu, hodnotenie, personal details
+ - Admin - neobmedzené práva, môže všetko
+ - Organizator - robí check-in, môže editovať registráciu, hodnotenie, personal details
  - Team-Lead - registruje jednotlivcov, vytvára tímy
  - Pozorovateľ/Public - vidí prihlásené tímy, výsledky ...
 
