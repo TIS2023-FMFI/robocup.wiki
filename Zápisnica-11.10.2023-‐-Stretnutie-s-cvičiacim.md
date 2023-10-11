@@ -2,7 +2,7 @@
 
 ## Na stretnutí s cvičiacim
 
-Na stretnutí s cvičiacim sme si prešli spísanú Zápisnicu so zadávateľom a predbežný návrh Katalógu požiadaviek. Taktiež sme presunuli písanie Katalógu požiadaviek z LateXu do zdieľaného wordovského dokumentu, kvôli jednoduchšej úprave a ľahšiemu písaniu pripomiekok. Na stretnutí sme si taktiež prerozdelili, ktorý člen má čo na starosti. 
+Na stretnutí s cvičiacim sme si prešli spísanú Zápisnicu so zadávateľom a predbežný návrh Katalógu požiadaviek. Taktiež sme presunuli písanie Katalógu požiadaviek z LateXu do zdieľaného wordovského dokumentu, kvôli jednoduchšej úprave a ľahšiemu písaniu pripomiekok. Na stretnutí sme si taktiež prerozdelili, ktorý člen má čo na starosti. Ak zostane čas, "Nice-to-have" požiadavky sa presunú do "Must-have" požiadaviek.
 
 ### Rozdelenie, kto mu čo na starosti
 * Komunikácia - Filip K.
