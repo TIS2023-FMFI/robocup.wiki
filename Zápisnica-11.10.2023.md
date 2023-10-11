@@ -6,4 +6,4 @@ Opravili sme program hanoi.c a pushli sme opravenu verziu do robocup repozitára
 ## Plán
 * Oboznámiť sa s vývojovým prostredím django.
 * Dokončiť opravu Katalógu požiadaviek - podkapitoly 1.3, 1.4.
-* Opýtať sa cvičiaceho/zadávateľa na food restrictions a ubytovanie
+* Opýtať sa na ďalšom stretnutí cvičiaceho/zadávateľa na food restrictions a ubytovanie
