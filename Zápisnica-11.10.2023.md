@@ -8,7 +8,7 @@ Na stretnutí s cvičiacim sme si prešli spísanú Zápisnicu so zadávateľom 
 * Komunikácia - Filip K.
 * Dokumentácia - Monika
 * Implementácia - Filip S.
-* Plán - Oliver
+* Práca - Oliver
 
 ### Pripomienky cvičiaceho ku Katalógu požiadaviek
 
@@ -17,4 +17,5 @@ Na stretnutí s cvičiacim sme si prešli spísanú Zápisnicu so zadávateľom 
 ## Plán
 * Prerobiť Katalóg požiadaviek podľa pripomienok cvičiaceho. - všetci
 * Opraviť kód v súbore hanoi.c tak, aby správne fungoval. - všetci
+* Popracovať na práci s Issues - všetci
 * Oboznámenie sa s vývojovým prostredím najprv každý samostatne, potom sa stretnúť a prebrať prípadné nejasnosti. - všetci 
