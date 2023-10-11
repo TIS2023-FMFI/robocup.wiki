@@ -13,7 +13,7 @@ Na stretnutí s cvičiacim sme si prešli spísanú Zápisnicu so zadávateľom 
 ### Pripomienky cvičiaceho ku Katalógu požiadaviek
 * Opraviť gramatické chyby v Introduction v 1.1 a 1.2
 * Doplniť do podkapitoly 1.3 definície a 1.4 webové stránky, doplniť informácie v 1.5
-* V podkapitole 2.1 prepísať do ľahko čitateľného textu, z ktorého by bolo zrejmé, ako bude webová stránka fungovať a aké budú mať jednotlivý používatelia právomoci
+* Podkapitolu 2.1 prepísať do ľahko čitateľného textu, z ktorého by bolo zrejmé, ako bude webová stránka fungovať a aké budú mať jednotlivý používatelia právomoci
 * V kapitole 3 podrobne, do bodov spísať jednotlivé funkcionality web stránky a jednotlivých používateľov
 
 
