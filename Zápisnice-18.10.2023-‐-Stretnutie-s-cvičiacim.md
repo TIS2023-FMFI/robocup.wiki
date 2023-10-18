@@ -1,1 +1,5 @@
 **Prítomní:**
+
+## Na cvičení
+
+## Plán
