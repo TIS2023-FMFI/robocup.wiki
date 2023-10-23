@@ -4,10 +4,14 @@
 
 - [ ] Spracovať katalóg požiadaviek do finálnej verzie a odoslať túto finálnu verziu cvičiacemu. 
 - [x] Prejsť django
-- [x] Začať robiť vizuálne návrhy cez moqups. Dohodnúť sa, kto si to vezme na starosti.
+- [ ] Začať robiť vizuálne návrhy cez moqups. 
+- [x] Dohodnúť sa, kto si to vezme na starosti.
 
 ## Na stretnutí
+Dohodli sme sa na prerozdelení jednotlivých úloh. 
 
 ## Plán
 * Oboznámiť sa s moqups. - všetci
 * Vytvorenie dizajnu v moqups - Oliver
+* Nastavenie virtuálneho prostredia na projekt - Filip S.
+* Nastavenie precommit hooku - Filip S.
