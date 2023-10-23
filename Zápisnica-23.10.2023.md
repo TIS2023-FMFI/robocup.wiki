@@ -4,7 +4,7 @@
 
 - [ ] Spracovať katalóg požiadaviek do finálnej verzie a odoslať túto finálnu verziu cvičiacemu. 
 - [x] Prejsť django
-- [ ] Začať robiť vizuálne návrhy cez moqups. 
+- [x] Začať robiť vizuálne návrhy cez moqups. 
 - [x] Dohodnúť sa, kto si vezme na starosti vytvorenie vizuálneho návrhu.
 
 ## Na stretnutí
