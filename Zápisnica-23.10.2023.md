@@ -16,4 +16,5 @@ Dohodli sme sa na prerozdelení jednotlivých úloh.
 * Nastavenie virtuálneho prostredia na projekt - Filip S. - urobené na stretnutí
 * Nastavenie precommit hooku - Filip S. - urobené na stretnutí
 * Vytvorenie dátového diagramu.
+* Updatovať python na 3.12. 
 * Treba sa pozrieť na schopnosti bootstrap.
