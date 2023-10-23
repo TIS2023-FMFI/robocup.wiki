@@ -2,7 +2,8 @@
 
 ## Agenda
 
-Spracovať katalóg požiadaviek do finálnej verzie a odoslať túto finálnu verziu cvičiacemu. Prejsť django
+- [ ] Spracovať katalóg požiadaviek do finálnej verzie a odoslať túto finálnu verziu cvičiacemu. \
+- [x] Prejsť django
 
 ## Na stretnutí
 
