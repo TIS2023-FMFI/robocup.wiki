@@ -13,7 +13,7 @@ Dohodli sme sa na prerozdelení jednotlivých úloh.
 ## Plán
 * Oboznámiť sa s moqups. - všetci
 * Vytvorenie dizajnu v moqups - Oliver
-* Nastavenie virtuálneho prostredia na projekt - Filip S.
-* Nastavenie precommit hooku - Filip S.
-* Vytvorenie dátového diagramu. - ? 
+* Nastavenie virtuálneho prostredia na projekt - Filip S. - urobené na stretnutí
+* Nastavenie precommit hooku - Filip S. - urobené na stretnutí
+* Vytvorenie dátového diagramu.
 * Treba sa pozrieť na schopnosti bootstrap.
