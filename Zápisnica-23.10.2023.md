@@ -16,3 +16,4 @@ Dohodli sme sa na prerozdelení jednotlivých úloh.
 * Nastavenie virtuálneho prostredia na projekt - Filip S.
 * Nastavenie precommit hooku - Filip S.
 * Vytvorenie dátového diagramu. - ? 
+* Treba sa pozrieť na schopnosti bootstrap.
