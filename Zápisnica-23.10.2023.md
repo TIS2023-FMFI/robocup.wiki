@@ -15,3 +15,4 @@ Dohodli sme sa na prerozdelení jednotlivých úloh.
 * Vytvorenie dizajnu v moqups - Oliver
 * Nastavenie virtuálneho prostredia na projekt - Filip S.
 * Nastavenie precommit hooku - Filip S.
+* Vytvorenie dátového diagramu. - ? 
