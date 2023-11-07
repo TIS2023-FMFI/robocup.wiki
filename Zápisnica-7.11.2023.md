@@ -8,8 +8,8 @@ Prítomní: Monika, Oliver, Filip
 Vytvorili sme návrh login page a registrácie tímov. Taktiež sme dokončili Katalóg požiadaviek do finálnej podoby.
 
 ## Plán 
-- [ ] vytvaranie konta organizatora
-- [ ] vytvaranie eventu
-- [ ] vytvaranie/editovanie kategorii
-- [ ] vysledkovky
-- [ ] nahravanie vysledkov
+* vytvaranie konta organizatora
+* vytvaranie eventu
+* vytvaranie/editovanie kategorii
+* vysledkovky
+* nahravanie vysledkov
