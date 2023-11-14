@@ -2,14 +2,13 @@
 
 ## Agenda
 
-- [ ] sfinalizovanie Katalógu požiadaviek.
-- [ ] Začať spisovať návrh.
-- [ ] Dokončiť grafický návrh webovej stránky. 
+- [x] sfinalizovanie Katalógu požiadaviek.
+- [x] Dokončiť grafický návrh webovej stránky. 
 
 ## Na stretnutí
-
-
+Dokončili sme katalóg požiadaviek do finálnej podoby. Dokončili sme grafický návrh webovej stránky.
 
 ## Plán
 * Začať s implementáciou - všetci
-* Dokončiť návrh - všetci
+* Začať so spisovaním dokumentu Návrh - Filip
+* Kreslenie grafu - niekto
