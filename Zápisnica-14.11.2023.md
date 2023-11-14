@@ -9,6 +9,6 @@
 Dokončili sme katalóg požiadaviek do finálnej podoby. Dokončili sme grafický návrh webovej stránky.
 
 ## Plán
-* Začať s implementáciou - všetci
+* Začať s implementáciou (17.11.2023) - všetci
 * Začať so spisovaním dokumentu Návrh - Filip
-* Kreslenie grafu - niekto
+* Kreslenie grafu - Monika, Oliver
