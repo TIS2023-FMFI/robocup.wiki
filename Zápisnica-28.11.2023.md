@@ -1,4 +1,5 @@
 **Prítomní**: Monika, Oliver
+
 **Chýba**: Filip - je na stretnutí
 
 ## Agenda
