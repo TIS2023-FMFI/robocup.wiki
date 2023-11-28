@@ -1,5 +1,5 @@
-**Prítomní: Monika, Oliver
-**Chýba: Filip - je na stretnutí
+**Prítomní**: Monika, Oliver
+**Chýba**: Filip - je na stretnutí
 
 ## Agenda
 - [x] Dokončiť katalóg požiadaviek
