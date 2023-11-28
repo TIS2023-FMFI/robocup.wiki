@@ -4,7 +4,7 @@
 ## Agenda
 - [ ] Dokončiť katalóg požiadaviek
 - [ ] Rozpracovať dokument Návrh
-- [ ] Diagram stavavý alebo sekvenčný
+- [ ] Diagram stavový alebo sekvenčný
 
 ## Na stretnutí
 
