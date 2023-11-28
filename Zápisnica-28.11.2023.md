@@ -2,11 +2,11 @@
 **Chýba: Filip - je na stretnutí
 
 ## Agenda
-- [ ] Dokončiť katalóg požiadaviek
+- [x] Dokončiť katalóg požiadaviek
 - [ ] Rozpracovať dokument Návrh
 - [ ] Diagram stavový alebo sekvenčný
 
 ## Na stretnutí
-
+Dokončili sme Katalóg požiadaviek na základe pripomienok zo stretnutia so zadávateľom. 
 
 
